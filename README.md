@@ -1,3 +1,6 @@
+heres the original tools website
+https://varianceripper.pages.dev/#rip
+
 # Variance — Licence System Security Review
 
 **Product:** Variance (Unity asset ripper / VR-port / mod tool), early access
